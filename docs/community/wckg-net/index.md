@@ -17,8 +17,8 @@ A guide for the first day player that gets you through the first month of play. 
 Note, this is not a normal user based wiki like [__Eve University__](https://wiki.eveuniversity.org/).  This is curated by Kismeteer, and any incorrect information has to filter through him to get updated in the guide.
 
 
-- [__Website__](https://www.wckg.net/Newbie)
-- [__Discord__](https://discord.gg/da39FyqXws)
+- [__wckg.net Newbie Guide__](https://www.wckg.net/Newbie) - Click to get started!
+- [__wckg.net discord__](https://discord.gg/da39FyqXws) - Can ask Kismeteer to fix/add guides in #wckg-tasks.
 
 ## Newbie guides
 
