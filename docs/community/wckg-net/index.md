@@ -12,16 +12,13 @@ maintainer:
 
 # Eve Online WCKG Newbie Guide
 
-A guide for the first day player that gets you through the first month of play.  Born from the cauldron of [:simple-discord: __Eveo Discord__](https://www.eveonline.com/discord) channel #new-player-questions, this guide is help you overcome the massive cliff of things to learn in the video game Eve Online.
+A guide for the first day player that gets you through the first month of play.  Born from the cauldron of [__EveO Discord__](https://www.eveonline.com/discord) channel #new-player-questions, this guide is help you overcome the massive cliff of things to learn in the video game Eve Online.
 
-Note, this is not a normal user based wiki like [:octicons-browser-16: __Eve University__](https://wiki.eveuniversity.org/Overview).  This is curated by Kismeteer, and any incorrect information has to filter through him to get updated in the guide.
+Note, this is not a normal user based wiki like [__Eve University__](https://wiki.eveuniversity.org/).  This is curated by Kismeteer, and any incorrect information has to filter through him to get updated in the guide.
 
-<div class="grid cards" markdown>
 
-- [:octicons-browser-16: __Website__](https://www.wckg.net/Newbie){ .esi-card-link }
-- [:simple-discord: __Discord__](https://discord.gg/da39FyqXws){ .esi-card-link }
-
-</div>
+- [__Website__](https://www.wckg.net/Newbie)
+- [__Discord__](https://discord.gg/da39FyqXws)
 
 ## Newbie guides
 
